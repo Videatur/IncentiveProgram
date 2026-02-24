@@ -1,0 +1,16 @@
+## Interface: 50503
+## Title: IncentiveProgram
+## Notes: Notifies when LFG Incentives (satchels) are available
+## IconTexture: Interface\Icons\INV_Misc_Coin_17
+## Author: Videatur
+## Version: 2.0.0
+## SavedVariables: IncentiveProgramDB
+
+# Libs
+embeds.xml
+
+init.lua
+core.lua
+menu.lua
+options.lua
+toast.lua
