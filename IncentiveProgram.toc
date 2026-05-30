@@ -1,9 +1,9 @@
-## Interface: 50503
+## Interface: 50503, 50504
 ## Title: IncentiveProgram
 ## Notes: Notifies when LFG Incentives (satchels) are available
 ## IconTexture: Interface\Icons\INV_Misc_Coin_17
 ## Author: Videatur
-## Version: 2.0.0
+## Version: 2.0.1
 ## SavedVariables: IncentiveProgramDB
 
 # Libs
